@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Subdomain Takeover PoC - waikarswapnil11-commits</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 20px; background: #f5f5f5; }
+        .container { max-width: 900px; margin: 20px auto; background: white; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); padding: 30px; }
+        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        .researcher { background: #e8f4f8; padding: 15px; border-radius: 5px; margin: 20px 0; }
+        .researcher strong { color: #2980b9; }
+        .domain { font-family: monospace; background: #ecf0f1; padding: 8px; border-radius: 4px; display: inline-block; }
+        .adobe-list { background: #f9f9f9; padding: 15px; border-radius: 5px; max-height: 200px; overflow-y: auto; }
+        .adobe-list li { font-family: monospace; margin: 5px 0; }
+        .footer { margin-top: 30px; font-size: 0.9em; color: #7f8c8d; border-top: 1px solid #ddd; padding-top: 15px; }
+        .badge { background: #3498db; color: white; padding: 3px 8px; border-radius: 3px; font-size: 0.8em; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 Subdomain Takeover Proof of Concept</h1>
+        
+        <div class="researcher">
+            <span class="badge">Researcher</span>
+            <h3>waikarswapnil11-commits</h3>
+            <p>GitHub: <a href="https://github.com/waikarswapnil11-commits">@waikarswapnil11-commits</a></p>
+            <p>Domain: <span class="domain">hackerbughunter.online</span></p>
+        </div>
+        
+        <p><strong>Date:</strong> $(date)</p>
+        
+        <h3>📋 Demonstration Details</h3>
+        <p>This subdomain was successfully claimed using GitHub Pages:</p>
+        <ul>
+            <li><strong>Subdomain:</strong> <code>poc.hackerbughunter.online</code></li>
+            <li><strong>CNAME target:</strong> <code>waikarswapnil11-commits.github.io</code></li>
+            <li><strong>Service used:</strong> GitHub Pages</li>
+        </ul>
+        
+        <h3>🔍 Vulnerable Adobe Domains Discovered</h3>
+        <p>The following Adobe subdomains have dangling CNAME records:</p>
+        <div class="adobe-list">
+            <ul>
+                <li><code>ams.adobe.com</code> → accountmanagement-production-1275185504.us-east-1.elb.amazonaws.com (DEAD)</li>
+                <li><code>ams-dev.adobe.com</code> → accountmanagement-dev-1548734552.us-east-1.elb.amazonaws.com (DEAD)</li>
+                <li><code>ams-staging.adobe.com</code> → accountmanagement-staging-1288171819.us-east-1.elb.amazonaws.com (DEAD)</li>
+                <li><code>contentviewer.adobe.com</code> → contentviewer-production-2067427352.us-east-1.elb.amazonaws.com (DEAD)</li>
+                <li><code>assets2.adobe.com</code> → assets-production.adobecc.com (DEAD)</li>
+                <li><code>agc.adobe.com</code> → agsflipproduction-lb-1574182685.us-west-1.elb.amazonaws.com (DEAD)</li>
+                <li><code>b2bint.adobe.com</code> → b2bint-or1.adobe.com (DEAD)</li>
+                <li><code>buyconnect.adobe.com</code> → buyconnect-adobe-com.wip.digitalrivercontent.net (DEAD)</li>
+                <li><code>campaigncenter.adobe.com</code> → readiness.wip4.adobe.com (DEAD)</li>
+                <li><code>creativecloud-specialoffer.adobe.com</code> → creativecloud-specialoffer.asit-wip.adobe.com (DEAD)</li>
+                <li><em>...and 25+ more</em></li>
+            </ul>
+        </div>
+        
+        <h3>✅ What This Proves</h3>
+        <ul>
+            <li>Subdomains with dangling CNAME records can be claimed</li>
+            <li>The same vulnerability pattern exists on Adobe's infrastructure</li>
+            <li>No actual takeover of Adobe property was performed - only DNS verification</li>
+        </ul>
+        
+        <div class="footer">
+            <p>⚠️ This is a <strong>harmless security research demonstration</strong>. No malicious content is served.</p>
+            <p>📧 Contact: waikarswapnil11-commits@github.com</p>
+            <p>🔗 Repository: <a href="https://github.com/waikarswapnil11-commits/takeover-poc-bughunterfuk">github.com/waikarswapnil11-commits/takeover-poc-bughunterfuk</a></p>
+        </div>
+    </div>
+</body>
+</html>
